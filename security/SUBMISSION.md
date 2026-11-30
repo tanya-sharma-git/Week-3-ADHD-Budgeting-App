@@ -1,11 +1,12 @@
-# Week 6 Security Challenge Submission
+# Penny Pal - Week 6 Submission
 
 ## Links
 
-- GitHub repository: https://github.com/tanya-sharma-git/Week-3-ADHD-Budgeting-App
-- Security research report: [security-research-report.md](security-research-report.md)
-- PenTest report: [pentest-report.md](pentest-report.md)
-- Research report slide deck (PDF): [security-research-slide-deck.pdf](security-research-slide-deck.pdf)
+1. My GitHub repository: https://github.com/tanya-sharma-git/Week-3-ADHD-Budgeting-App
+2. My security research report (presentation layer): https://github.com/tanya-sharma-git/Week-3-ADHD-Budgeting-App/blob/main/security/security-research-report.md
+3. My research report slide deck (PDF): https://github.com/tanya-sharma-git/Week-3-ADHD-Budgeting-App/blob/main/security/security-research-slide-deck.pdf
+4. My PenTest report: https://github.com/tanya-sharma-git/Week-3-ADHD-Budgeting-App/blob/main/security/pentest-report.md
+5. My live app on Vercel: https://week-3-adhd-budgeting-app-drab.vercel.app
 
 ## What I Did
 
