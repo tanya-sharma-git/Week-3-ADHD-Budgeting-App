@@ -5,6 +5,7 @@
 - GitHub repository: https://github.com/tanya-sharma-git/Week-3-ADHD-Budgeting-App
 - Security research report: [security-research-report.md](security-research-report.md)
 - PenTest report: [pentest-report.md](pentest-report.md)
+- Research report slide deck: https://claude.ai/artifact/99DqvdYZ5VhHiAigdYLVw7 (Claude artifact; share or export to PDF to view)
 
 ## What I Did
 
